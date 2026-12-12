@@ -1,0 +1,53 @@
+---
+import { type Locale, getLocalePrefix, useTranslations } from "@i18n/index";
+
+interface Props {
+  locale: Locale;
+  categories: Array<{ slug: string; count: number; comingSoon: boolean }>;
+}
+
+const { locale, categories } = Astro.props;
+const t = useTranslations(locale);
+const prefix = getLocalePrefix(locale);
+---
+
+<section class="container-xl pb-24" aria-labelledby="home-categories-title">
+  <h2 id="home-categories-title" class="wb-h2 mb-6" data-reveal>{t("home.categories.title")}</h2>
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-2" data-stagger>
+    {categories.map((cat) =>
+      cat.comingSoon ? (
+        <div class="home-cat opacity-50 cursor-not-allowed" aria-disabled="true">
+          <span>{t(`category.${cat.slug}` as any)}</span>
+          <span class="home-cat__count">{t("category.comingSoon")}</span>
+        </div>
+      ) : (
+        <a class="home-cat hover:border-wb-muted" href={`${prefix}/library?category=${cat.slug}`}>
+          <span>{t(`category.${cat.slug}` as any)}</span>
+          <span class="home-cat__count">{cat.count}</span>
+        </a>
+      )
+    )}
+  </div>
+</section>
+
+<style>
+  .home-cat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid #25304a;
+    border-radius: 8px;
+    background: #131b2e;
+    color: #e8ecf4;
+    font-size: 15px;
+    font-weight: 600;
+    transition: border-color 120ms ease-out;
+  }
+  .home-cat__count {
+    font: 500 12px "JetBrains Mono", monospace;
+    color: #8d99b3;
+    font-variant-numeric: tabular-nums;
+  }
+</style>

@@ -1,0 +1,118 @@
+---
+import { type Locale, useTranslations } from "@i18n/index";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+const MCP_URL = "https://mcp.stealthis.dev/mcp";
+
+const clients = [
+  {
+    id: "claude",
+    label: "Claude Code",
+    file: "terminal",
+    code: `claude mcp add stealthis --transport http ${MCP_URL}`,
+  },
+  {
+    id: "cursor",
+    label: "Cursor",
+    file: ".cursor/mcp.json",
+    code: JSON.stringify({ mcpServers: { stealthis: { type: "http", url: MCP_URL } } }, null, 2),
+  },
+  {
+    id: "codex",
+    label: "Codex",
+    file: "~/.codex/config.toml",
+    code: `[mcp_servers.stealthis]\nurl = "${MCP_URL}"`,
+  },
+];
+---
+
+<section id="mcp" class="container-xl pb-24 home-mcp" aria-labelledby="home-mcp-title" data-mcp>
+  <div data-reveal>
+    <h2 id="home-mcp-title" class="wb-h2">{t("home.mcp.title")}</h2>
+    <p class="mt-3 max-w-[44ch] text-[15px] leading-6 text-wb-muted">{t("home.mcp.lead")}</p>
+    <div class="flex flex-wrap gap-2 mt-5" role="tablist" aria-label="MCP client">
+      {clients.map((client, i) => (
+        <button class="home-mcp__client" type="button" role="tab" aria-selected={i === 0 ? "true" : "false"} data-mcp-tab={client.id}>
+          {client.label}
+        </button>
+      ))}
+    </div>
+  </div>
+  <div class="wb-panel" data-reveal>
+    {clients.map((client, i) => (
+      <div data-mcp-panel={client.id} hidden={i !== 0}>
+        <div class="wb-bar">
+          <span class="font-mono text-xs text-wb-muted">{client.file}</span>
+          <button
+            class="wb-btn wb-btn--ghost wb-btn--sm"
+            type="button"
+            data-mcp-copy
+            data-label={t("home.workbench.copy")}
+            data-copied-label={t("home.workbench.copied")}
+          >
+            {t("home.workbench.copy")}
+          </button>
+        </div>
+        <pre class="wb-code"><code>{client.code}</code></pre>
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .home-mcp {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .home-mcp__client {
+    padding: 6px 14px;
+    border: 1px solid #25304a;
+    border-radius: 4px;
+    color: #8d99b3;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color 120ms ease-out, background-color 120ms ease-out;
+  }
+  .home-mcp__client:hover {
+    color: #e8ecf4;
+  }
+  .home-mcp__client[aria-selected="true"] {
+    background: #38bdf8;
+    border-color: #38bdf8;
+    color: #0b1120;
+  }
+  @media (max-width: 1023px) {
+    .home-mcp {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>("[data-mcp]")) {
+    const tabs = root.querySelectorAll<HTMLButtonElement>("[data-mcp-tab]");
+    const panels = root.querySelectorAll<HTMLElement>("[data-mcp-panel]");
+    for (const tab of tabs) {
+      tab.addEventListener("click", () => {
+        for (const other of tabs) other.setAttribute("aria-selected", String(other === tab));
+        for (const panel of panels) panel.hidden = panel.dataset.mcpPanel !== tab.dataset.mcpTab;
+      });
+    }
+    for (const btn of root.querySelectorAll<HTMLButtonElement>("[data-mcp-copy]")) {
+      btn.addEventListener("click", () => {
+        void navigator.clipboard?.writeText(btn.closest("[data-mcp-panel]")?.querySelector("code")?.textContent ?? "");
+        btn.textContent = btn.dataset.copiedLabel ?? "";
+        setTimeout(() => {
+          btn.textContent = btn.dataset.label ?? "";
+        }, 1400);
+      });
+    }
+  }
+</script>

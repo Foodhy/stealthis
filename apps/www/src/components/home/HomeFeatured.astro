@@ -1,0 +1,151 @@
+---
+import { type Locale, getLocalePrefix, useTranslations } from "@i18n/index";
+import { SITE_URLS } from "@lib/urls";
+
+interface FeaturedResource {
+  slug: string;
+  title: string;
+  difficulty: "easy" | "med" | "hard";
+  tech: string[];
+  labRoute: string;
+}
+
+interface Props {
+  locale: Locale;
+  resources: FeaturedResource[];
+  show: number;
+}
+
+const { locale, resources, show } = Astro.props;
+const t = useTranslations(locale);
+const prefix = getLocalePrefix(locale);
+---
+
+<section class="home-rail" aria-labelledby="home-featured-title" data-rail>
+  <div class="home-rail__pin" data-rail-pin>
+    <div class="container-xl flex items-baseline justify-between gap-4 mb-6">
+      <h2 id="home-featured-title" class="wb-h2" data-reveal>{t("home.featured.title")}</h2>
+      <a href={`${prefix}/library`} class="wb-link">{t("home.featured.viewAll")} →</a>
+    </div>
+    <div class="home-rail__track" data-rail-track data-show={show}>
+      {resources.map((resource, i) => (
+        <article class="home-card" data-tilt="8" hidden={i >= show}>
+          <div class="home-card__preview">
+            <iframe data-src={`${SITE_URLS.lab}${resource.labRoute}/`} title={`${resource.title} preview`} tabindex="-1" loading="lazy"></iframe>
+          </div>
+          <div class="home-card__body">
+            <div class="flex justify-between gap-2">
+              <h3 class="home-card__title">
+                <a href={`/r/${resource.slug}`}>{resource.title}</a>
+              </h3>
+              <span class="font-mono text-xs text-wb-muted shrink-0">{t(`resource.difficulty.${resource.difficulty}`)}</span>
+            </div>
+            <div class="mt-auto flex items-center justify-between gap-2">
+              <div class="flex gap-1">
+                {resource.tech.slice(0, 2).map((tech) => (
+                  <span class="home-card__tag">{tech}</span>
+                ))}
+              </div>
+              <a class="wb-link" href={`${SITE_URLS.lab}${resource.labRoute}/`} target="_blank" rel="noopener">
+                {t("home.workbench.openLab")} →
+              </a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <script is:inline>
+      (() => {
+        const track = document.currentScript.previousElementSibling;
+        const cards = [...track.children];
+        for (let i = cards.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [cards[i], cards[j]] = [cards[j], cards[i]];
+        }
+        const show = Number(track.dataset.show);
+        cards.forEach((card, i) => {
+          if (i < show) {
+            card.hidden = false;
+            track.append(card);
+          } else card.remove();
+        });
+      })();
+    </script>
+  </div>
+</section>
+
+<style>
+  .home-rail {
+    overflow: hidden;
+    padding-bottom: 96px;
+  }
+  .home-rail__track {
+    display: flex;
+    gap: 24px;
+    width: max-content;
+    padding-inline: max(24px, calc((100vw - 1232px) / 2));
+  }
+  .home-card {
+    width: 420px;
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #25304a;
+    border-radius: 12px;
+    background: #131b2e;
+    transform-style: preserve-3d;
+    transition: border-color 120ms ease-out;
+  }
+  .home-card:hover {
+    border-color: #8d99b3;
+  }
+  .home-card__preview {
+    height: 260px;
+    overflow: hidden;
+    border-bottom: 1px solid #25304a;
+    background: #0e1526;
+  }
+  .home-card__preview iframe {
+    width: 200%;
+    height: 200%;
+    border: 0;
+    transform: scale(0.5);
+    transform-origin: 0 0;
+    pointer-events: none;
+  }
+  .home-card__body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+  }
+  .home-card__title {
+    font: 600 20px/26px "Bricolage Grotesque", system-ui, sans-serif;
+    color: #e8ecf4;
+  }
+  .home-card__title a:hover {
+    color: #38bdf8;
+  }
+  .home-card__tag {
+    font: 500 12px "JetBrains Mono", monospace;
+    color: #8d99b3;
+    border: 1px solid #25304a;
+    background: #0b1120;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  @media (max-width: 1023px) {
+    .home-rail__track {
+      width: auto;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 8px;
+    }
+    .home-card {
+      width: min(80vw, 380px);
+      scroll-snap-align: start;
+    }
+  }
+</style>
