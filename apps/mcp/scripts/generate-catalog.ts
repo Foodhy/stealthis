@@ -9,12 +9,29 @@
  * Run: bun run scripts/generate-catalog.ts
  */
 
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadResources } from "@stealthis/schema";
 
 const CONTENT_DIR = fileURLToPath(new URL("../../../packages/content", import.meta.url));
+const RESOURCES_DIR = path.join(CONTENT_DIR, "resources");
+
+// A few resource folders differ from their slug only by case. Resolve the real
+// directory so a case-sensitive checkout still publishes those snippets.
+const resourceDirBySlug = new Map<string, string>();
+for (const entry of readdirSync(RESOURCES_DIR, { withFileTypes: true })) {
+  if (!entry.isDirectory()) continue;
+  const key = entry.name.toLowerCase();
+  if (!resourceDirBySlug.has(key) || entry.name === key) {
+    resourceDirBySlug.set(key, entry.name);
+  }
+}
+
+function resourceDirFor(slug: string) {
+  const folder = resourceDirBySlug.get(slug.toLowerCase()) ?? slug;
+  return path.join(RESOURCES_DIR, folder);
+}
 
 const SNIPPET_FILES: Record<string, string> = {
   html: "snippets/html.html",
@@ -44,7 +61,7 @@ rmSync(snippetsDir, { recursive: true, force: true });
 mkdirSync(snippetsDir, { recursive: true });
 
 const entries = resources.map((resource) => {
-  const resourceDir = path.join(CONTENT_DIR, `resources/${resource.slug}`);
+  const resourceDir = resourceDirFor(resource.slug);
   const snippets: Record<string, string> = {};
 
   for (const [key, relPath] of Object.entries(SNIPPET_FILES)) {
