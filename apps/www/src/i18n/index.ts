@@ -69,6 +69,17 @@ export const LOCALE_OG_TAG: Record<Locale, string> = {
 };
 
 const en = {
+  "nav.philosophy": "Philosophy",
+  "philosophy.description":
+    "Why StealThis exists: reference-first building, reuse with control, and humans and bots working from the same context.",
+  "home.workbench.copy": "Copy code",
+  "home.workbench.copied": "Copied",
+  "home.workbench.openLab": "Open in Lab",
+  "home.stats.demos": "Live demos",
+  "home.mcp.title": "Connect your agent",
+  "home.mcp.lead":
+    "One URL, no API key. Claude, Cursor or Codex can search the catalog and pull snippets directly.",
+  "home.philosophy.cta": "Read the philosophy",
   "badge.new": "New",
   "nav.library": "Library",
   "nav.docs": "Docs",
@@ -154,7 +165,8 @@ const en = {
   "designScan.proxy.copyStart": "Copy start command",
   "designScan.proxy.copied": "Copied",
   "designScan.proxy.stop": "Stop helper",
-  "designScan.proxy.stopFailed": "Could not stop the helper. Close the terminal or press Ctrl+C there.",
+  "designScan.proxy.stopFailed":
+    "Could not stop the helper. Close the terminal or press Ctrl+C there.",
   "designScan.proxy.statusUp": "Responding. Ready to capture.",
   "designScan.proxy.statusChecking": "Checking…",
   "designScan.proxy.statusDown":
@@ -276,26 +288,6 @@ const en = {
   "home.manifesto.outcomeC.text": "every reuse makes the next build easier.",
   "home.manifesto.future":
     "Future direction: custom visual systems, custom workflow setups, and software creation from anywhere with your own rules.",
-  "home.roadmap.eyebrow": "Roadmap in progress",
-  "home.roadmap.title": "From foundations to an AI-first web framework",
-  "home.roadmap.lead":
-    "We are building this in public, step by step. The path starts with strong foundations, then documentation quality, then project generation workflows, and finally a lightweight framework to build web software with AI support.",
-  "home.roadmap.dot.foundation": "Foundation",
-  "home.roadmap.dot.docs": "Docs quality",
-  "home.roadmap.dot.builder": "Builder",
-  "home.roadmap.dot.framework": "Framework",
-  "home.roadmap.phase1.title": "Build the foundation",
-  "home.roadmap.phase1.body":
-    "Stabilize the base architecture, core pages, reusable primitives, and visual language.",
-  "home.roadmap.phase2.title": "Improve docs with best practices",
-  "home.roadmap.phase2.body":
-    "Make guidance clearer, practical, and actionable so people can implement faster with less confusion.",
-  "home.roadmap.phase3.title": "Improve the builder for project creation",
-  "home.roadmap.phase3.body":
-    "Reduce setup friction and make project scaffolding more controllable from references.",
-  "home.roadmap.phase4.title": "Create the basic StealThis framework",
-  "home.roadmap.phase4.body":
-    "A simple framework for web projects, inspired by Astro-style workflows and focused on AI-assisted creation.",
   "home.keywords.eyebrow": "Project language",
   "home.keywords.title": "The words that define this project",
   "home.keywords.lead":
@@ -721,6 +713,17 @@ const en = {
 } as const;
 
 const es = {
+  "nav.philosophy": "Filosofía",
+  "philosophy.description":
+    "Por qué existe StealThis: construir desde referencias, reutilizar con control, y humanos y bots trabajando con el mismo contexto.",
+  "home.workbench.copy": "Copiar código",
+  "home.workbench.copied": "Copiado",
+  "home.workbench.openLab": "Abrir en Lab",
+  "home.stats.demos": "Demos en vivo",
+  "home.mcp.title": "Conecta tu agente",
+  "home.mcp.lead":
+    "Una URL, sin API key. Claude, Cursor o Codex pueden buscar en el catálogo y traer snippets directamente.",
+  "home.philosophy.cta": "Leer la filosofía",
   "nav.library": "Librería",
   "nav.docs": "Docs",
   "nav.lab": "Lab",
@@ -804,7 +807,8 @@ const es = {
   "designScan.proxy.copyStart": "Copiar comando de arranque",
   "designScan.proxy.copied": "Copiado",
   "designScan.proxy.stop": "Apagar helper",
-  "designScan.proxy.stopFailed": "No se pudo apagar el helper. Cierra la terminal o pulsa Ctrl+C allí.",
+  "designScan.proxy.stopFailed":
+    "No se pudo apagar el helper. Cierra la terminal o pulsa Ctrl+C allí.",
   "designScan.proxy.statusUp": "Responde. Listo para capturar.",
   "designScan.proxy.statusChecking": "Comprobando…",
   "designScan.proxy.statusDown":
@@ -911,26 +915,6 @@ const es = {
   "home.manifesto.outcomeC.text": "cada reutilización hace más fácil la siguiente entrega.",
   "home.manifesto.future":
     "Dirección futura: sistemas visuales propios, flujos de trabajo personalizados y creación de software desde cualquier lugar con tus propias reglas.",
-  "home.roadmap.eyebrow": "Roadmap en progreso",
-  "home.roadmap.title": "De las bases a un framework web AI-first",
-  "home.roadmap.lead":
-    "Estamos construyendo esto en público, paso a paso. El camino empieza con bases sólidas, luego calidad de documentación, después flujos de generación de proyectos y finalmente un framework ligero para construir software web con soporte de IA.",
-  "home.roadmap.dot.foundation": "Fundación",
-  "home.roadmap.dot.docs": "Calidad docs",
-  "home.roadmap.dot.builder": "Builder",
-  "home.roadmap.dot.framework": "Framework",
-  "home.roadmap.phase1.title": "Construir la base",
-  "home.roadmap.phase1.body":
-    "Estabilizar arquitectura base, páginas núcleo, primitivas reutilizables y lenguaje visual.",
-  "home.roadmap.phase2.title": "Mejorar docs con buenas prácticas",
-  "home.roadmap.phase2.body":
-    "Hacer la guía más clara, práctica y accionable para implementar más rápido con menos confusión.",
-  "home.roadmap.phase3.title": "Mejorar el builder para crear proyectos",
-  "home.roadmap.phase3.body":
-    "Reducir fricción de setup y hacer el scaffolding más controlable a partir de referencias.",
-  "home.roadmap.phase4.title": "Crear el framework base de StealThis",
-  "home.roadmap.phase4.body":
-    "Un framework simple para proyectos web, inspirado en flujos estilo Astro y enfocado en creación asistida por IA.",
   "home.keywords.eyebrow": "Lenguaje del proyecto",
   "home.keywords.title": "Las palabras que definen este proyecto",
   "home.keywords.lead":
@@ -1357,6 +1341,17 @@ const es = {
 
 const fr: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Philosophie",
+  "philosophy.description":
+    "Pourquoi StealThis existe : construire à partir de références, réutiliser avec contrôle, humains et bots partageant le même contexte.",
+  "home.workbench.copy": "Copier le code",
+  "home.workbench.copied": "Copié",
+  "home.workbench.openLab": "Ouvrir dans Lab",
+  "home.stats.demos": "Démos live",
+  "home.mcp.title": "Connectez votre agent",
+  "home.mcp.lead":
+    "Une URL, sans clé API. Claude, Cursor ou Codex peuvent chercher dans le catalogue et récupérer les snippets.",
+  "home.philosophy.cta": "Lire la philosophie",
   "nav.library": "Bibliothèque",
   "nav.build": "Builder",
   "nav.styleforge": "StyleForge",
@@ -1449,26 +1444,6 @@ const fr: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "chaque réutilisation facilite la prochaine livraison.",
   "home.manifesto.future":
     "Direction future : systèmes visuels personnalisés, workflows personnalisés et création logicielle depuis n'importe où avec vos propres règles.",
-  "home.roadmap.eyebrow": "Roadmap en cours",
-  "home.roadmap.title": "Des fondations à un framework web AI-first",
-  "home.roadmap.lead":
-    "Nous construisons ce projet en public, étape par étape. Le chemin commence par des fondations solides, puis la qualité de la documentation, ensuite des workflows de génération de projets, et enfin un framework léger pour créer des logiciels web avec le support de l'IA.",
-  "home.roadmap.dot.foundation": "Fondation",
-  "home.roadmap.dot.docs": "Qualité docs",
-  "home.roadmap.dot.builder": "Builder",
-  "home.roadmap.dot.framework": "Framework",
-  "home.roadmap.phase1.title": "Construire la fondation",
-  "home.roadmap.phase1.body":
-    "Stabiliser l'architecture de base, les pages cœur, les primitives réutilisables et le langage visuel.",
-  "home.roadmap.phase2.title": "Améliorer la doc avec les bonnes pratiques",
-  "home.roadmap.phase2.body":
-    "Rendre les guides plus clairs, pratiques et actionnables pour implémenter plus vite avec moins de confusion.",
-  "home.roadmap.phase3.title": "Améliorer le builder pour créer des projets",
-  "home.roadmap.phase3.body":
-    "Réduire la friction de setup et rendre le scaffolding plus contrôlable à partir de références.",
-  "home.roadmap.phase4.title": "Créer le framework de base de StealThis",
-  "home.roadmap.phase4.body":
-    "Un framework simple pour projets web, inspiré des workflows de type Astro et axé sur la création assistée par IA.",
   "home.keywords.eyebrow": "Langage du projet",
   "home.keywords.title": "Les mots qui définissent ce projet",
   "home.keywords.lead":
@@ -1877,6 +1852,17 @@ const fr: Record<keyof typeof en, string> = {
 
 const ja: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "フィロソフィー",
+  "philosophy.description":
+    "StealThis が存在する理由：リファレンスから作り、コントロールを保って再利用し、人とボットが同じ文脈で働くこと。",
+  "home.workbench.copy": "コードをコピー",
+  "home.workbench.copied": "コピーしました",
+  "home.workbench.openLab": "Lab で開く",
+  "home.stats.demos": "ライブデモ",
+  "home.mcp.title": "エージェントを接続",
+  "home.mcp.lead":
+    "URL ひとつ、API キー不要。Claude、Cursor、Codex がカタログを検索してスニペットを直接取得できます。",
+  "home.philosophy.cta": "フィロソフィーを読む",
   "nav.library": "ライブラリ",
   "nav.docs": "ドキュメント",
   "nav.build": "ビルダー",
@@ -1970,26 +1956,6 @@ const ja: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "再利用のたびに次の開発が楽になる。",
   "home.manifesto.future":
     "今後の方向性: 独自ビジュアルシステム、独自ワークフロー、そして自分のルールでどこからでもソフトウェアを作れる環境。",
-  "home.roadmap.eyebrow": "ロードマップ進行中",
-  "home.roadmap.title": "基盤からAIファーストなWebフレームワークへ",
-  "home.roadmap.lead":
-    "このプロジェクトは公開で段階的に進めています。まずは強い基盤、次にドキュメント品質、その次にプロジェクト生成ワークフロー、そして最後にAI支援でWebソフトウェアを作るための軽量フレームワークへ進みます。",
-  "home.roadmap.dot.foundation": "基盤",
-  "home.roadmap.dot.docs": "ドキュメント品質",
-  "home.roadmap.dot.builder": "ビルダー",
-  "home.roadmap.dot.framework": "フレームワーク",
-  "home.roadmap.phase1.title": "基盤を固める",
-  "home.roadmap.phase1.body":
-    "基礎アーキテクチャ、主要ページ、再利用プリミティブ、ビジュアル言語を安定させる。",
-  "home.roadmap.phase2.title": "ベストプラクティスでドキュメントを改善",
-  "home.roadmap.phase2.body":
-    "ガイドをより明確・実践的・実行可能にし、混乱を減らして実装速度を上げる。",
-  "home.roadmap.phase3.title": "プロジェクト作成のためにビルダーを改善",
-  "home.roadmap.phase3.body":
-    "セットアップの摩擦を減らし、リファレンス起点でスキャフォールディングをより制御可能にする。",
-  "home.roadmap.phase4.title": "StealThisの基本フレームワークを作る",
-  "home.roadmap.phase4.body":
-    "Astro系ワークフローに着想を得た、AI支援の開発に焦点を当てたシンプルなWeb向けフレームワーク。",
   "home.keywords.eyebrow": "プロジェクトの言語",
   "home.keywords.title": "このプロジェクトを定義する言葉",
   "home.keywords.lead":
@@ -2395,6 +2361,17 @@ const ja: Record<keyof typeof en, string> = {
 
 const ms: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Falsafah",
+  "philosophy.description":
+    "Mengapa StealThis wujud: membina daripada rujukan, guna semula dengan kawalan, manusia dan bot bekerja dengan konteks yang sama.",
+  "home.workbench.copy": "Salin kod",
+  "home.workbench.copied": "Disalin",
+  "home.workbench.openLab": "Buka dalam Lab",
+  "home.stats.demos": "Demo langsung",
+  "home.mcp.title": "Sambungkan ejen anda",
+  "home.mcp.lead":
+    "Satu URL, tanpa kunci API. Claude, Cursor atau Codex boleh mencari katalog dan menarik snippet terus.",
+  "home.philosophy.cta": "Baca falsafah",
   "nav.library": "Perpustakaan",
   "nav.arcade": "Arcade",
   "nav.applications": "Apl",
@@ -2493,26 +2470,6 @@ const ms: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "setiap penggunaan semula memudahkan binaan seterusnya.",
   "home.manifesto.future":
     "Arah masa depan: sistem visual tersuai, tetapan aliran kerja tersuai, dan penciptaan perisian dari mana-mana sahaja mengikut peraturan anda sendiri.",
-  "home.roadmap.eyebrow": "Peta jalan sedang berjalan",
-  "home.roadmap.title": "Dari asas ke rangka kerja web berteraskan AI",
-  "home.roadmap.lead":
-    "Kami membinanya secara terbuka, langkah demi langkah. Laluan ini bermula dengan asas yang kukuh, kemudian kualiti dokumentasi, kemudian aliran kerja penjanaan projek, dan akhirnya rangka kerja ringan untuk membina perisian web dengan sokongan AI.",
-  "home.roadmap.dot.foundation": "Asas",
-  "home.roadmap.dot.docs": "Kualiti dokumen",
-  "home.roadmap.dot.builder": "Pembina",
-  "home.roadmap.dot.framework": "Rangka kerja",
-  "home.roadmap.phase1.title": "Bina asas",
-  "home.roadmap.phase1.body":
-    "Menstabilkan seni bina asas, halaman teras, primitif boleh guna semula, dan bahasa visual.",
-  "home.roadmap.phase2.title": "Tingkatkan dokumen dengan amalan terbaik",
-  "home.roadmap.phase2.body":
-    "Jadikan panduan lebih jelas, praktikal, dan boleh terus digunakan supaya orang boleh melaksana lebih cepat dengan kurang kekeliruan.",
-  "home.roadmap.phase3.title": "Perbaiki builder untuk penciptaan projek",
-  "home.roadmap.phase3.body":
-    "Kurangkan geseran persediaan dan jadikan scaffolding projek lebih terkawal berasaskan rujukan.",
-  "home.roadmap.phase4.title": "Cipta rangka kerja asas StealThis",
-  "home.roadmap.phase4.body":
-    "Rangka kerja ringkas untuk projek web, diinspirasikan oleh aliran kerja gaya Astro dan berfokus pada penciptaan berbantu AI.",
   "home.keywords.eyebrow": "Bahasa projek",
   "home.keywords.title": "Perkataan yang mentakrifkan projek ini",
   "home.keywords.lead":
@@ -2888,6 +2845,17 @@ const ms: Record<keyof typeof en, string> = {
 
 const hi: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "फ़िलॉसफ़ी",
+  "philosophy.description":
+    "StealThis क्यों है: रेफ़रेंस से बनाना, नियंत्रण के साथ दोबारा इस्तेमाल, और इंसान व बॉट एक ही संदर्भ से काम करें।",
+  "home.workbench.copy": "कोड कॉपी करें",
+  "home.workbench.copied": "कॉपी हो गया",
+  "home.workbench.openLab": "Lab में खोलें",
+  "home.stats.demos": "लाइव डेमो",
+  "home.mcp.title": "अपना एजेंट जोड़ें",
+  "home.mcp.lead":
+    "एक URL, कोई API key नहीं। Claude, Cursor या Codex कैटलॉग खोजकर सीधे स्निपेट ला सकते हैं।",
+  "home.philosophy.cta": "फ़िलॉसफ़ी पढ़ें",
   "nav.library": "लाइब्रेरी",
   "nav.arcade": "Arcade",
   "nav.applications": "ऐप्स",
@@ -2983,26 +2951,6 @@ const hi: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "हर reuse अगली build को आसान बनाता है।",
   "home.manifesto.future":
     "आगे की दिशा: कस्टम visual systems, कस्टम workflow setups, और आपके अपने नियमों के साथ कहीं से भी software creation.",
-  "home.roadmap.eyebrow": "रोडमैप प्रगति में",
-  "home.roadmap.title": "मज़बूत नींव से AI-first web framework तक",
-  "home.roadmap.lead":
-    "हम इसे खुले में, कदम दर कदम बना रहे हैं। यात्रा मज़बूत foundations से शुरू होती है, फिर बेहतर docs, फिर project generation workflows, और अंत में AI support के साथ web software बनाने के लिए एक हल्का framework.",
-  "home.roadmap.dot.foundation": "नींव",
-  "home.roadmap.dot.docs": "डॉक्स गुणवत्ता",
-  "home.roadmap.dot.builder": "बिल्डर",
-  "home.roadmap.dot.framework": "फ़्रेमवर्क",
-  "home.roadmap.phase1.title": "नींव बनाएं",
-  "home.roadmap.phase1.body":
-    "बेस आर्किटेक्चर, मुख्य पेज, reusable primitives और visual language को स्थिर करें।",
-  "home.roadmap.phase2.title": "best practices के साथ docs बेहतर करें",
-  "home.roadmap.phase2.body":
-    "मार्गदर्शन को ज़्यादा स्पष्ट, व्यावहारिक और actionable बनाएं ताकि लोग कम भ्रम में तेज़ी से implement कर सकें।",
-  "home.roadmap.phase3.title": "project creation के लिए builder बेहतर करें",
-  "home.roadmap.phase3.body":
-    "setup friction कम करें और references से project scaffolding को ज़्यादा controllable बनाएं।",
-  "home.roadmap.phase4.title": "बेसिक StealThis framework बनाएं",
-  "home.roadmap.phase4.body":
-    "वेब प्रोजेक्ट्स के लिए एक सरल framework, जो Astro-style workflows से प्रेरित है और AI-assisted creation पर केंद्रित है।",
   "home.keywords.eyebrow": "प्रोजेक्ट की भाषा",
   "home.keywords.title": "वे शब्द जो इस प्रोजेक्ट को परिभाषित करते हैं",
   "home.keywords.lead":
@@ -3371,6 +3319,17 @@ const hi: Record<keyof typeof en, string> = {
 
 const ko: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "철학",
+  "philosophy.description":
+    "StealThis가 존재하는 이유: 레퍼런스에서 시작하고, 통제하며 재사용하고, 사람과 봇이 같은 맥락에서 일하는 것.",
+  "home.workbench.copy": "코드 복사",
+  "home.workbench.copied": "복사됨",
+  "home.workbench.openLab": "Lab에서 열기",
+  "home.stats.demos": "라이브 데모",
+  "home.mcp.title": "에이전트 연결",
+  "home.mcp.lead":
+    "URL 하나, API 키 없음. Claude, Cursor, Codex가 카탈로그를 검색하고 스니펫을 바로 가져옵니다.",
+  "home.philosophy.cta": "철학 읽기",
   "nav.library": "라이브러리",
   "nav.arcade": "Arcade",
   "nav.applications": "앱",
@@ -3466,26 +3425,6 @@ const ko: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "재사용할수록 다음 빌드는 더 쉬워집니다.",
   "home.manifesto.future":
     "앞으로의 방향: 맞춤형 시각 시스템, 맞춤형 워크플로 설정, 그리고 자신만의 규칙으로 어디서든 소프트웨어를 만드는 것.",
-  "home.roadmap.eyebrow": "진행 중인 로드맵",
-  "home.roadmap.title": "기반부터 AI 우선 웹 프레임워크까지",
-  "home.roadmap.lead":
-    "우리는 이 작업을 공개적으로, 단계별로 만들고 있습니다. 시작은 탄탄한 기반, 다음은 문서 품질, 그다음은 프로젝트 생성 워크플로, 마지막은 AI 지원으로 웹 소프트웨어를 만드는 가벼운 프레임워크입니다.",
-  "home.roadmap.dot.foundation": "기반",
-  "home.roadmap.dot.docs": "문서 품질",
-  "home.roadmap.dot.builder": "빌더",
-  "home.roadmap.dot.framework": "프레임워크",
-  "home.roadmap.phase1.title": "기반 다지기",
-  "home.roadmap.phase1.body":
-    "기본 아키텍처, 핵심 페이지, 재사용 가능한 프리미티브, 시각 언어를 안정화합니다.",
-  "home.roadmap.phase2.title": "모범 사례로 문서 개선",
-  "home.roadmap.phase2.body":
-    "안내를 더 명확하고 실용적으로 만들어 혼란을 줄이고 더 빠르게 구현할 수 있게 합니다.",
-  "home.roadmap.phase3.title": "프로젝트 생성을 위한 빌더 개선",
-  "home.roadmap.phase3.body":
-    "셋업 마찰을 줄이고 레퍼런스 기반 프로젝트 스캐폴딩을 더 잘 통제할 수 있게 합니다.",
-  "home.roadmap.phase4.title": "기본 StealThis 프레임워크 만들기",
-  "home.roadmap.phase4.body":
-    "Astro 스타일 워크플로에서 영감을 받고 AI 보조 제작에 집중한 단순한 웹 프로젝트 프레임워크입니다.",
   "home.keywords.eyebrow": "프로젝트 언어",
   "home.keywords.title": "이 프로젝트를 정의하는 단어",
   "home.keywords.lead":
@@ -3856,6 +3795,17 @@ const ko: Record<keyof typeof en, string> = {
 
 const nl: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Filosofie",
+  "philosophy.description":
+    "Waarom StealThis bestaat: bouwen vanuit referenties, hergebruik met controle, en mensen en bots die vanuit dezelfde context werken.",
+  "home.workbench.copy": "Code kopiëren",
+  "home.workbench.copied": "Gekopieerd",
+  "home.workbench.openLab": "Openen in Lab",
+  "home.stats.demos": "Live demo's",
+  "home.mcp.title": "Verbind je agent",
+  "home.mcp.lead":
+    "Eén URL, geen API-sleutel. Claude, Cursor of Codex kunnen de catalogus doorzoeken en snippets direct ophalen.",
+  "home.philosophy.cta": "Lees de filosofie",
   "nav.library": "Bibliotheek",
   "nav.arcade": "Arcade",
   "nav.applications": "Apps",
@@ -3953,26 +3903,6 @@ const nl: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "elk hergebruik maakt de volgende build eenvoudiger.",
   "home.manifesto.future":
     "Toekomstige richting: aangepaste visuele systemen, aangepaste workflow-opstellingen en software maken vanaf elke plek met je eigen regels.",
-  "home.roadmap.eyebrow": "Roadmap in uitvoering",
-  "home.roadmap.title": "Van fundamenten naar een AI-first webframework",
-  "home.roadmap.lead":
-    "We bouwen dit in het openbaar, stap voor stap. De route begint met sterke fundamenten, daarna documentatiekwaliteit, daarna workflows voor projectgeneratie en uiteindelijk een licht framework om websoftware te bouwen met AI-ondersteuning.",
-  "home.roadmap.dot.foundation": "Fundament",
-  "home.roadmap.dot.docs": "Docskwaliteit",
-  "home.roadmap.dot.builder": "Bouwer",
-  "home.roadmap.dot.framework": "Raamwerk",
-  "home.roadmap.phase1.title": "Bouw het fundament",
-  "home.roadmap.phase1.body":
-    "Stabiliseer de basisarchitectuur, kernpagina's, herbruikbare primitives en de visuele taal.",
-  "home.roadmap.phase2.title": "Verbeter docs met best practices",
-  "home.roadmap.phase2.body":
-    "Maak begeleiding duidelijker, praktischer en direct bruikbaar zodat mensen sneller kunnen implementeren met minder verwarring.",
-  "home.roadmap.phase3.title": "Verbeter de builder voor projectcreatie",
-  "home.roadmap.phase3.body":
-    "Verminder setup-wrijving en maak projectscaffolding vanuit referenties beter bestuurbaar.",
-  "home.roadmap.phase4.title": "Maak het basis-StealThis-framework",
-  "home.roadmap.phase4.body":
-    "Een eenvoudig framework voor webprojecten, geinspireerd op Astro-achtige workflows en gericht op AI-ondersteunde creatie.",
   "home.keywords.eyebrow": "Projecttaal",
   "home.keywords.title": "De woorden die dit project definieren",
   "home.keywords.lead":
@@ -4348,6 +4278,17 @@ const nl: Record<keyof typeof en, string> = {
 
 const de: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Philosophie",
+  "philosophy.description":
+    "Warum es StealThis gibt: von Referenzen aus bauen, mit Kontrolle wiederverwenden, Menschen und Bots im selben Kontext.",
+  "home.workbench.copy": "Code kopieren",
+  "home.workbench.copied": "Kopiert",
+  "home.workbench.openLab": "In Lab öffnen",
+  "home.stats.demos": "Live-Demos",
+  "home.mcp.title": "Verbinde deinen Agenten",
+  "home.mcp.lead":
+    "Eine URL, kein API-Key. Claude, Cursor oder Codex können den Katalog durchsuchen und Snippets direkt holen.",
+  "home.philosophy.cta": "Philosophie lesen",
   "nav.library": "Bibliothek",
   "nav.arcade": "Arcade",
   "nav.applications": "Apps",
@@ -4446,26 +4387,6 @@ const de: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "jede Wiederverwendung macht den nächsten Build einfacher.",
   "home.manifesto.future":
     "Zukünftige Richtung: eigene visuelle Systeme, eigene Workflow-Setups und Softwareentwicklung von überall nach deinen Regeln.",
-  "home.roadmap.eyebrow": "Roadmap in Arbeit",
-  "home.roadmap.title": "Von Grundlagen zu einem AI-first Web-Framework",
-  "home.roadmap.lead":
-    "Wir bauen das öffentlich, Schritt für Schritt. Der Weg beginnt mit starken Grundlagen, dann Dokumentationsqualität, dann Workflows zur Projekterstellung und schließlich einem leichten Framework, um Websoftware mit AI-Unterstützung zu bauen.",
-  "home.roadmap.dot.foundation": "Grundlagen",
-  "home.roadmap.dot.docs": "Dokuqualität",
-  "home.roadmap.dot.builder": "Baukasten",
-  "home.roadmap.dot.framework": "Web-Framework",
-  "home.roadmap.phase1.title": "Grundlagen bauen",
-  "home.roadmap.phase1.body":
-    "Die Basisarchitektur, Kernseiten, wiederverwendbaren Primitive und die visuelle Sprache stabilisieren.",
-  "home.roadmap.phase2.title": "Dokumentation mit Best Practices verbessern",
-  "home.roadmap.phase2.body":
-    "Leitlinien klarer, praktischer und umsetzbarer machen, damit Menschen schneller und mit weniger Verwirrung implementieren können.",
-  "home.roadmap.phase3.title": "Den Builder für Projekterstellung verbessern",
-  "home.roadmap.phase3.body":
-    "Setup-Reibung reduzieren und das Projekt-Scaffolding aus Referenzen besser steuerbar machen.",
-  "home.roadmap.phase4.title": "Das grundlegende StealThis-Framework erstellen",
-  "home.roadmap.phase4.body":
-    "Ein einfaches Framework für Webprojekte, inspiriert von Astro-ähnlichen Workflows und mit Fokus auf AI-gestützte Erstellung.",
   "home.keywords.eyebrow": "Projektsprache",
   "home.keywords.title": "Die Wörter, die dieses Projekt definieren",
   "home.keywords.lead":
@@ -4841,6 +4762,17 @@ const de: Record<keyof typeof en, string> = {
 
 const ptBr: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Filosofia",
+  "philosophy.description":
+    "Por que o StealThis existe: construir a partir de referências, reutilizar com controle, e humanos e bots trabalhando com o mesmo contexto.",
+  "home.workbench.copy": "Copiar código",
+  "home.workbench.copied": "Copiado",
+  "home.workbench.openLab": "Abrir no Lab",
+  "home.stats.demos": "Demos ao vivo",
+  "home.mcp.title": "Conecte seu agente",
+  "home.mcp.lead":
+    "Uma URL, sem API key. Claude, Cursor ou Codex podem buscar no catálogo e trazer snippets diretamente.",
+  "home.philosophy.cta": "Ler a filosofia",
   "badge.new": "Nuevo",
   "nav.library": "Biblioteca",
   "nav.arcade": "Arcade",
@@ -4939,26 +4871,6 @@ const ptBr: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "cada reutilização facilita a próxima build.",
   "home.manifesto.future":
     "Direção futura: sistemas visuais personalizados, configurações de fluxo de trabalho personalizadas e criação de software de qualquer lugar com as suas próprias regras.",
-  "home.roadmap.eyebrow": "Roadmap em andamento",
-  "home.roadmap.title": "Das fundações a um framework web AI-first",
-  "home.roadmap.lead":
-    "Estamos construindo isso em público, passo a passo. O caminho começa com fundações fortes, depois qualidade de documentação, depois fluxos de geração de projetos e por fim um framework leve para construir software web com suporte de IA.",
-  "home.roadmap.dot.foundation": "Fundação",
-  "home.roadmap.dot.docs": "Qualidade da docs",
-  "home.roadmap.dot.builder": "Construtor",
-  "home.roadmap.dot.framework": "Estrutura",
-  "home.roadmap.phase1.title": "Construir a fundação",
-  "home.roadmap.phase1.body":
-    "Estabilizar a arquitetura base, as páginas principais, os primitivos reutilizáveis e a linguagem visual.",
-  "home.roadmap.phase2.title": "Melhorar a docs com boas práticas",
-  "home.roadmap.phase2.body":
-    "Tornar a orientação mais clara, prática e acionável para que as pessoas implementem mais rápido e com menos confusão.",
-  "home.roadmap.phase3.title": "Melhorar o builder para criação de projetos",
-  "home.roadmap.phase3.body":
-    "Reduzir o atrito de setup e tornar o scaffolding de projetos mais controlável a partir de referências.",
-  "home.roadmap.phase4.title": "Criar o framework básico do StealThis",
-  "home.roadmap.phase4.body":
-    "Um framework simples para projetos web, inspirado em fluxos no estilo Astro e focado em criação assistida por IA.",
   "home.keywords.eyebrow": "Linguagem do projeto",
   "home.keywords.title": "As palavras que definem este projeto",
   "home.keywords.lead":
@@ -5336,6 +5248,17 @@ const ptBr: Record<keyof typeof en, string> = {
 
 const zhCn: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "理念",
+  "philosophy.description":
+    "StealThis 存在的理由：从参考出发构建、在掌控中复用，让人和机器人基于同一上下文工作。",
+  "home.workbench.copy": "复制代码",
+  "home.workbench.copied": "已复制",
+  "home.workbench.openLab": "在 Lab 中打开",
+  "home.stats.demos": "在线示例",
+  "home.mcp.title": "连接你的智能体",
+  "home.mcp.lead":
+    "一个 URL，无需 API key。Claude、Cursor 或 Codex 可以搜索目录并直接获取代码片段。",
+  "home.philosophy.cta": "阅读理念",
   "nav.library": "资源库",
   "nav.arcade": "Arcade",
   "nav.applications": "应用",
@@ -5431,22 +5354,6 @@ const zhCn: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "每次复用都会让下一次构建更容易。",
   "home.manifesto.future":
     "未来方向：自定义视觉系统、自定义工作流配置，以及在你自己的规则下随时随地构建软件。",
-  "home.roadmap.eyebrow": "路线图进行中",
-  "home.roadmap.title": "从基础到 AI-first Web 框架",
-  "home.roadmap.lead":
-    "我们正在公开地一步步构建。路径从稳固基础开始，然后提升文档质量，再到项目生成工作流，最终形成一个轻量框架，在 AI 支持下构建 Web 软件。",
-  "home.roadmap.dot.foundation": "基础",
-  "home.roadmap.dot.docs": "文档质量",
-  "home.roadmap.dot.builder": "构建器",
-  "home.roadmap.dot.framework": "框架",
-  "home.roadmap.phase1.title": "打造基础",
-  "home.roadmap.phase1.body": "稳定底层架构、核心页面、可复用原语与视觉语言。",
-  "home.roadmap.phase2.title": "用最佳实践改进文档",
-  "home.roadmap.phase2.body": "让指导更清晰、实用、可执行，帮助更快落地并减少困惑。",
-  "home.roadmap.phase3.title": "改进项目创建构建器",
-  "home.roadmap.phase3.body": "降低初始化摩擦，让项目脚手架更可控并以参考驱动。",
-  "home.roadmap.phase4.title": "创建基础版 StealThis 框架",
-  "home.roadmap.phase4.body": "一个简洁的 Web 项目框架，受 Astro 式工作流启发，聚焦 AI 辅助开发。",
   "home.keywords.eyebrow": "项目语言",
   "home.keywords.title": "定义这个项目的词语",
   "home.keywords.lead":
@@ -5841,6 +5748,17 @@ const zhCn: Record<keyof typeof en, string> = {
 };
 
 const zhHk: Record<keyof typeof en, string> = {
+  "nav.philosophy": "理念",
+  "philosophy.description":
+    "StealThis 存在的原因：從參考出發構建、在掌控中重用，讓人與機械人基於同一脈絡工作。",
+  "home.workbench.copy": "複製程式碼",
+  "home.workbench.copied": "已複製",
+  "home.workbench.openLab": "在 Lab 開啟",
+  "home.stats.demos": "即時示範",
+  "home.mcp.title": "連接你的智能體",
+  "home.mcp.lead":
+    "一個 URL，無需 API key。Claude、Cursor 或 Codex 可以搜尋目錄並直接取得程式片段。",
+  "home.philosophy.cta": "閱讀理念",
   ...zhCn,
   "nav.library": "資源庫",
   "nav.arcade": "Arcade",
@@ -5916,15 +5834,6 @@ const zhHk: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.accent": "知識複利：",
   "home.manifesto.future":
     "未來方向：自訂視覺系統、自訂工作流程配置，以及依照你自己的規則隨時隨地打造軟體。",
-  "home.roadmap.eyebrow": "路線圖進行中",
-  "home.roadmap.title": "從基礎走向 AI-first Web 框架",
-  "home.roadmap.lead":
-    "我們正公開一步步打造這個專案。路徑從穩固基礎開始，接著提升文件品質，再到專案生成工作流程，最終形成可在 AI 支援下打造 Web 軟體的輕量框架。",
-  "home.roadmap.dot.docs": "文件品質",
-  "home.roadmap.phase1.title": "打造基礎",
-  "home.roadmap.phase2.title": "以最佳實務改進文件",
-  "home.roadmap.phase3.title": "改進專案建立建置器",
-  "home.roadmap.phase4.title": "建立 StealThis 基礎框架",
   "home.keywords.eyebrow": "專案語言",
   "home.keywords.title": "定義這個專案的詞語",
   "home.keywords.lead":
@@ -6292,6 +6201,17 @@ const zhHk: Record<keyof typeof en, string> = {
 
 const it: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Filosofia",
+  "philosophy.description":
+    "Perché esiste StealThis: costruire da riferimenti, riutilizzare con controllo, umani e bot che lavorano dallo stesso contesto.",
+  "home.workbench.copy": "Copia codice",
+  "home.workbench.copied": "Copiato",
+  "home.workbench.openLab": "Apri in Lab",
+  "home.stats.demos": "Demo live",
+  "home.mcp.title": "Collega il tuo agente",
+  "home.mcp.lead":
+    "Un URL, nessuna API key. Claude, Cursor o Codex possono cercare nel catalogo e prendere gli snippet direttamente.",
+  "home.philosophy.cta": "Leggi la filosofia",
   "nav.library": "Libreria",
   "nav.arcade": "Arcade",
   "nav.applications": "App",
@@ -6392,26 +6312,6 @@ const it: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "ogni riuso rende più facile la build successiva.",
   "home.manifesto.future":
     "Direzione futura: sistemi visivi personalizzati, setup di workflow personalizzati e creazione software da ovunque con le tue regole.",
-  "home.roadmap.eyebrow": "Roadmap in corso",
-  "home.roadmap.title": "Dalle fondamenta a un framework web AI-first",
-  "home.roadmap.lead":
-    "Stiamo costruendo in pubblico, passo dopo passo. Il percorso parte da fondamenta solide, poi qualità della documentazione, poi workflow di generazione progetti e infine un framework leggero per costruire software web con supporto AI.",
-  "home.roadmap.dot.foundation": "Fondamenta",
-  "home.roadmap.dot.docs": "Qualità docs",
-  "home.roadmap.dot.builder": "Builder",
-  "home.roadmap.dot.framework": "Framework",
-  "home.roadmap.phase1.title": "Costruire le fondamenta",
-  "home.roadmap.phase1.body":
-    "Stabilizzare architettura base, pagine core, primitive riutilizzabili e linguaggio visivo.",
-  "home.roadmap.phase2.title": "Migliorare docs con best practice",
-  "home.roadmap.phase2.body":
-    "Rendere le guide più chiare, pratiche e azionabili per implementare più velocemente con meno confusione.",
-  "home.roadmap.phase3.title": "Migliorare il builder per creare progetti",
-  "home.roadmap.phase3.body":
-    "Ridurre la frizione di setup e rendere lo scaffolding più controllabile partendo dai riferimenti.",
-  "home.roadmap.phase4.title": "Creare il framework base di StealThis",
-  "home.roadmap.phase4.body":
-    "Un framework semplice per progetti web, ispirato ai workflow in stile Astro e focalizzato sulla creazione assistita dall'AI.",
   "home.keywords.eyebrow": "Linguaggio del progetto",
   "home.keywords.title": "Le parole che definiscono questo progetto",
   "home.keywords.lead":
@@ -6822,6 +6722,17 @@ const it: Record<keyof typeof en, string> = {
 
 const pl: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Filozofia",
+  "philosophy.description":
+    "Dlaczego istnieje StealThis: budowanie od referencji, ponowne użycie pod kontrolą, ludzie i boty pracujący w tym samym kontekście.",
+  "home.workbench.copy": "Kopiuj kod",
+  "home.workbench.copied": "Skopiowano",
+  "home.workbench.openLab": "Otwórz w Lab",
+  "home.stats.demos": "Dema na żywo",
+  "home.mcp.title": "Podłącz swojego agenta",
+  "home.mcp.lead":
+    "Jeden URL, bez klucza API. Claude, Cursor lub Codex mogą przeszukać katalog i pobrać snippety bezpośrednio.",
+  "home.philosophy.cta": "Przeczytaj filozofię",
   "nav.library": "Biblioteka",
   "nav.arcade": "Arcade",
   "nav.applications": "Apps",
@@ -6922,26 +6833,6 @@ const pl: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "każde ponowne użycie ułatwia kolejną budowę.",
   "home.manifesto.future":
     "Kierunek na przyszłość: własne systemy wizualne, własne konfiguracje workflow i tworzenie oprogramowania z dowolnego miejsca według własnych zasad.",
-  "home.roadmap.eyebrow": "Roadmap w toku",
-  "home.roadmap.title": "Od fundamentów do frameworka webowego AI-first",
-  "home.roadmap.lead":
-    "Budujemy to publicznie, krok po kroku. Droga zaczyna się od mocnych fundamentów, potem jakości dokumentacji, następnie workflow generowania projektów, a na końcu lekkiego frameworka do tworzenia web software z wsparciem AI.",
-  "home.roadmap.dot.foundation": "Fundament",
-  "home.roadmap.dot.docs": "Jakość docs",
-  "home.roadmap.dot.builder": "Builder",
-  "home.roadmap.dot.framework": "Framework",
-  "home.roadmap.phase1.title": "Zbuduj fundament",
-  "home.roadmap.phase1.body":
-    "Ustabilizuj bazową architekturę, kluczowe strony, wielokrotnego użytku prymitywy i język wizualny.",
-  "home.roadmap.phase2.title": "Ulepsz docs zgodnie z best practices",
-  "home.roadmap.phase2.body":
-    "Spraw, by wskazówki były jaśniejsze, praktyczne i wykonalne, aby wdrażać szybciej i z mniejszym zamieszaniem.",
-  "home.roadmap.phase3.title": "Ulepsz builder do tworzenia projektów",
-  "home.roadmap.phase3.body":
-    "Zmniejsz tarcie na etapie setupu i zwiększ kontrolę nad scaffoldingiem opartym o referencje.",
-  "home.roadmap.phase4.title": "Stwórz podstawowy framework StealThis",
-  "home.roadmap.phase4.body":
-    "Prosty framework dla projektów webowych, inspirowany workflow w stylu Astro i skupiony na tworzeniu wspieranym przez AI.",
   "home.keywords.eyebrow": "Język projektu",
   "home.keywords.title": "Słowa, które definiują ten projekt",
   "home.keywords.lead":
@@ -7352,6 +7243,17 @@ const pl: Record<keyof typeof en, string> = {
 
 const uk: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Філософія",
+  "philosophy.description":
+    "Навіщо існує StealThis: будувати від референсів, перевикористовувати з контролем, люди й боти працюють в одному контексті.",
+  "home.workbench.copy": "Копіювати код",
+  "home.workbench.copied": "Скопійовано",
+  "home.workbench.openLab": "Відкрити в Lab",
+  "home.stats.demos": "Живі демо",
+  "home.mcp.title": "Підключіть свого агента",
+  "home.mcp.lead":
+    "Один URL, без API-ключа. Claude, Cursor або Codex можуть шукати в каталозі й одразу брати сніпети.",
+  "home.philosophy.cta": "Читати філософію",
   "nav.library": "Бібліотека",
   "nav.arcade": "Arcade",
   "nav.applications": "Застосунки",
@@ -7454,26 +7356,6 @@ const uk: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "кожне повторне використання спрощує наступну збірку.",
   "home.manifesto.future":
     "Подальший напрям: власні візуальні системи, власні workflow-конфігурації та створення софту звідусіль за власними правилами.",
-  "home.roadmap.eyebrow": "Робота над roadmap триває",
-  "home.roadmap.title": "Від фундаменту до AI-first вебфреймворку",
-  "home.roadmap.lead":
-    "Ми будуємо це публічно, крок за кроком. Шлях починається з міцної основи, далі йде якість документації, потім workflows для створення проєктів, а в кінці — легкий фреймворк для розробки вебсофту з підтримкою AI.",
-  "home.roadmap.dot.foundation": "Фундамент",
-  "home.roadmap.dot.docs": "Якість docs",
-  "home.roadmap.dot.builder": "Builder",
-  "home.roadmap.dot.framework": "Фреймворк",
-  "home.roadmap.phase1.title": "Побудувати фундамент",
-  "home.roadmap.phase1.body":
-    "Стабілізувати базову архітектуру, ключові сторінки, повторно використовувані примітиви та візуальну мову.",
-  "home.roadmap.phase2.title": "Покращити docs за найкращими практиками",
-  "home.roadmap.phase2.body":
-    "Зробити гайд зрозумілішим, практичнішим і прикладнішим, щоб люди могли впроваджувати швидше й з меншим рівнем плутанини.",
-  "home.roadmap.phase3.title": "Покращити builder для створення проєктів",
-  "home.roadmap.phase3.body":
-    "Зменшити friction на старті та зробити scaffolding проєктів більш керованим на основі референсів.",
-  "home.roadmap.phase4.title": "Створити базовий фреймворк StealThis",
-  "home.roadmap.phase4.body":
-    "Простий фреймворк для вебпроєктів, натхненний Astro-подібними workflows і сфокусований на AI-assisted creation.",
   "home.keywords.eyebrow": "Мова проєкту",
   "home.keywords.title": "Слова, що визначають цей проєкт",
   "home.keywords.lead":
@@ -7885,6 +7767,17 @@ const uk: Record<keyof typeof en, string> = {
 
 const ru: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "Философия",
+  "philosophy.description":
+    "Зачем существует StealThis: строить от референсов, переиспользовать под контролем, люди и боты работают в одном контексте.",
+  "home.workbench.copy": "Копировать код",
+  "home.workbench.copied": "Скопировано",
+  "home.workbench.openLab": "Открыть в Lab",
+  "home.stats.demos": "Живые демо",
+  "home.mcp.title": "Подключите своего агента",
+  "home.mcp.lead":
+    "Один URL, без API-ключа. Claude, Cursor или Codex могут искать в каталоге и сразу брать сниппеты.",
+  "home.philosophy.cta": "Читать философию",
   "nav.library": "Библиотека",
   "nav.docs": "Документация",
   "nav.lab": "Лаб",
@@ -8239,6 +8132,17 @@ const ru: Record<keyof typeof en, string> = {
 
 const ar: Record<keyof typeof en, string> = {
   ...en,
+  "nav.philosophy": "الفلسفة",
+  "philosophy.description":
+    "لماذا يوجد StealThis: البناء انطلاقًا من المراجع، وإعادة الاستخدام بتحكم، وعمل البشر والبوتات من السياق نفسه.",
+  "home.workbench.copy": "نسخ الكود",
+  "home.workbench.copied": "تم النسخ",
+  "home.workbench.openLab": "افتح في Lab",
+  "home.stats.demos": "عروض حية",
+  "home.mcp.title": "اربط وكيلك",
+  "home.mcp.lead":
+    "رابط واحد بلا مفتاح API. يمكن لـ Claude أو Cursor أو Codex البحث في الكتالوج وجلب المقتطفات مباشرة.",
+  "home.philosophy.cta": "اقرأ الفلسفة",
   "nav.library": "المكتبة",
   "nav.arcade": "Arcade",
   "nav.applications": "التطبيقات",
@@ -8340,26 +8244,6 @@ const ar: Record<keyof typeof en, string> = {
   "home.manifesto.outcomeC.text": "كل إعادة استخدام تجعل البناء التالي أسهل.",
   "home.manifesto.future":
     "التوجه المستقبلي: أنظمة بصرية مخصصة وإعدادات سير عمل مخصصة وإنشاء برمجيات من أي مكان بقواعدك الخاصة.",
-  "home.roadmap.eyebrow": "خارطة الطريق قيد التنفيذ",
-  "home.roadmap.title": "من الأسس إلى إطار ويب ذكاء اصطناعي أولًا",
-  "home.roadmap.lead":
-    "نحن نبني هذا بشكل علني خطوة بخطوة. يبدأ المسار بأسس قوية ثم جودة التوثيق ثم سير عمل توليد المشاريع وأخيرًا إطار خفيف لبناء برمجيات الويب بدعم الذكاء الاصطناعي.",
-  "home.roadmap.dot.foundation": "الأساس",
-  "home.roadmap.dot.docs": "جودة التوثيق",
-  "home.roadmap.dot.builder": "البناء",
-  "home.roadmap.dot.framework": "الإطار",
-  "home.roadmap.phase1.title": "بناء الأساس",
-  "home.roadmap.phase1.body":
-    "تثبيت البنية الأساسية والصفحات الجوهرية والعناصر القابلة لإعادة الاستخدام واللغة البصرية.",
-  "home.roadmap.phase2.title": "تحسين التوثيق بأفضل الممارسات",
-  "home.roadmap.phase2.body":
-    "جعل التوجيه أكثر وضوحًا وعملية وقابلية للتنفيذ حتى يتمكن الناس من التنفيذ بسرعة أكبر.",
-  "home.roadmap.phase3.title": "تحسين الباني لإنشاء المشاريع",
-  "home.roadmap.phase3.body":
-    "تقليل احتكاك الإعداد وجعل سقالة المشروع أكثر قابلية للتحكم من المراجع.",
-  "home.roadmap.phase4.title": "إنشاء إطار StealThis الأساسي",
-  "home.roadmap.phase4.body":
-    "إطار بسيط لمشاريع الويب مستوحى من سير عمل Astro ومركّز على الإنشاء بمساعدة الذكاء الاصطناعي.",
   "home.keywords.eyebrow": "لغة المشروع",
   "home.keywords.title": "الكلمات التي تحدد هذا المشروع",
   "home.keywords.lead":

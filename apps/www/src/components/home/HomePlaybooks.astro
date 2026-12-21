@@ -1,0 +1,44 @@
+---
+import { type Locale, useTranslations } from "@i18n/index";
+import { SITE_URLS } from "@lib/urls";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+
+const playbooks = [
+  { n: 1, path: "frontend-performance/case-large-lists" },
+  { n: 2, path: "backend-data/case-slow-endpoint" },
+  { n: 3, path: "platform-choice/case-new-product" },
+  { n: 4, path: "frontend-performance/case-frozen-ui" },
+] as const;
+---
+
+<section class="container-xl pb-24" aria-labelledby="home-playbooks-title">
+  <div class="flex flex-wrap items-baseline justify-between gap-4 mb-2">
+    <h2 id="home-playbooks-title" class="wb-h2" data-reveal>{t("home.playbooks.title")}</h2>
+    <a href={`${SITE_URLS.docs}/playbooks/`} target="_blank" rel="noopener" class="wb-link">{t("home.playbooks.viewAll")} →</a>
+  </div>
+  <p class="mb-6 max-w-2xl text-[15px] leading-6 text-wb-muted">{t("home.playbooks.lead")}</p>
+  <div class="border-t border-wb-border" data-stagger>
+    {playbooks.map((pb) => (
+      <a
+        href={`${SITE_URLS.docs}/playbooks/${pb.path}/`}
+        target="_blank"
+        rel="noopener"
+        class="group flex items-center justify-between gap-4 border-b border-wb-border px-2 py-5 transition-colors duration-[120ms] hover:bg-wb-surface"
+      >
+        <div>
+          <h3 class="font-display text-xl font-semibold text-wb-text transition-colors duration-[120ms] group-hover:text-wb-accent">
+            {t(`home.playbooks.card${pb.n}.title`)}
+          </h3>
+          <p class="mt-1 text-[15px] text-wb-muted">{t(`home.playbooks.card${pb.n}.desc`)}</p>
+        </div>
+        <span class="font-mono text-xs text-wb-muted shrink-0 group-hover:text-wb-accent" aria-hidden="true">→</span>
+      </a>
+    ))}
+  </div>
+</section>

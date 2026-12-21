@@ -10,6 +10,7 @@ const LOCALIZED_BASE_PATHS = [
   "/changelog",
   "/skills",
   "/design-scan",
+  "/philosophy",
 ];
 const STATIC_PATHS = [
   ...new Set(

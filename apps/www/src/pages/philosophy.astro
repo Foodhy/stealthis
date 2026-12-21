@@ -1,0 +1,216 @@
+---
+import { getAlternateLinks, getLocaleFromUrl, getLocalePrefix, useTranslations } from "@i18n/index";
+import Base from "@layouts/Base.astro";
+
+const locale = getLocaleFromUrl(Astro.url);
+const t = useTranslations(locale);
+const prefix = getLocalePrefix(locale);
+const alternateLinks = getAlternateLinks("/philosophy");
+const canonicalPath = prefix ? `${prefix}/philosophy` : "/philosophy";
+
+const keywords = [
+  "control",
+  "reference",
+  "reuse",
+  "collaboration",
+  "practice",
+  "ownership",
+  "clarity",
+  "ship",
+] as const;
+const steps = [1, 2, 3, 4] as const;
+const outcomes = ["A", "B", "C"] as const;
+const scramblePhrases = t("home.scramble.phrases")
+  .split("||")
+  .map((phrase) => phrase.trim());
+---
+
+<Base
+  title={t("nav.philosophy")}
+  description={t("philosophy.description")}
+  canonicalPath={canonicalPath}
+  alternateLinks={alternateLinks}
+>
+  <section class="container-xl ph-hero">
+    <p class="font-mono text-xs text-wb-accent" data-intro>{t("home.manifesto.eyebrow")}</p>
+    <h1 class="ph-title" data-intro>{t("home.manifesto.title")}</h1>
+    <p class="ph-lead" data-intro>{t("home.manifesto.lead")}</p>
+    <div class="ph-body" data-intro>
+      <p>{t("home.manifesto.body1")}</p>
+      <p>{t("home.manifesto.body2")}</p>
+    </div>
+  </section>
+
+  <section class="container-xl" aria-labelledby="ph-keywords">
+    <h2 id="ph-keywords" class="sr-only">{t("home.keywords.title")}</h2>
+    {keywords.map((key) => (
+      <article class="ph-kw">
+        <p class="ph-kw__word" data-split>{t(`home.keywords.${key}.word`)}</p>
+        <p class="ph-kw__text" data-reveal>
+          <span class="text-wb-text font-semibold">{t(`home.keywords.${key}.accent`)}</span> {t(`home.keywords.${key}.text`)}
+        </p>
+      </article>
+    ))}
+  </section>
+
+  <section class="container-xl py-24" aria-labelledby="ph-howto">
+    <h2 id="ph-howto" class="wb-h2" data-reveal>{t("home.manifesto.howToTitle")}</h2>
+    <ol class="ph-steps" data-stagger>
+      {steps.map((n) => (
+        <li class="ph-step">
+          <span class="font-mono text-xs text-wb-muted">{String(n).padStart(2, "0")}</span>
+          <b>{t(`home.manifesto.step${n}.accent`)}</b>
+          <span>{t(`home.manifesto.step${n}.text`)}</span>
+        </li>
+      ))}
+    </ol>
+
+    <h2 class="wb-h2 mt-20" data-reveal>{t("home.manifesto.practiceTitle")}</h2>
+    <p class="ph-body mt-3" data-reveal>{t("home.manifesto.practiceBody")}</p>
+    <ul class="ph-steps ph-steps--3" data-stagger>
+      {outcomes.map((key) => (
+        <li class="ph-step">
+          <b>{t(`home.manifesto.outcome${key}.accent`)}</b>
+          <span>{t(`home.manifesto.outcome${key}.text`)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="ph-band" aria-label={t("home.scramble.title")}>
+    <p class="ph-band__line" data-scramble={JSON.stringify(scramblePhrases)} aria-live="polite">{scramblePhrases[0]}</p>
+    <a href={`${prefix}/library`} class="wb-btn wb-btn--primary mt-8" data-magnetic>{t("hero.cta.browse")}</a>
+  </section>
+</Base>
+
+<style>
+  .ph-hero {
+    max-width: 880px;
+    margin-inline: auto;
+    padding-top: 88px;
+    padding-bottom: 72px;
+  }
+  .ph-title {
+    margin-top: 12px;
+    font: 800 clamp(40px, 7vw, 76px) / 1.05 "Bricolage Grotesque", system-ui, sans-serif;
+    letter-spacing: -0.03em;
+    color: #e8ecf4;
+  }
+  .ph-lead {
+    margin-top: 20px;
+    font-size: 20px;
+    line-height: 30px;
+    color: #e8ecf4;
+  }
+  .ph-body {
+    display: grid;
+    gap: 12px;
+    margin-top: 16px;
+    max-width: 68ch;
+    font-size: 16px;
+    line-height: 26px;
+    color: #8d99b3;
+  }
+  .ph-kw {
+    padding-block: 48px;
+    border-top: 1px solid #25304a;
+  }
+  .ph-kw:nth-child(odd of .ph-kw) {
+    text-align: end;
+  }
+  .ph-kw:nth-child(odd of .ph-kw) .ph-kw__text {
+    margin-inline-start: auto;
+  }
+  .ph-kw__word {
+    overflow: hidden;
+    font: 800 clamp(44px, 10vw, 128px) / 0.95 "Bricolage Grotesque", system-ui, sans-serif;
+    letter-spacing: -0.04em;
+    color: #e8ecf4;
+  }
+  .ph-kw__word :global(.ch) {
+    display: inline-block;
+  }
+  .ph-kw__text {
+    margin-top: 16px;
+    max-width: 56ch;
+    font-size: 18px;
+    line-height: 28px;
+    color: #8d99b3;
+  }
+  .ph-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 24px;
+    padding: 0;
+    list-style: none;
+  }
+  .ph-steps--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ph-step {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+    border: 1px solid #25304a;
+    border-radius: 8px;
+    background: #131b2e;
+    color: #8d99b3;
+    font-size: 14px;
+  }
+  .ph-step b {
+    color: #e8ecf4;
+    font-size: 16px;
+  }
+  .ph-band {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 120px 24px;
+    border-top: 1px solid #25304a;
+    text-align: center;
+  }
+  .ph-band__line {
+    min-height: 1.2em;
+    font: 700 clamp(26px, 5.5vw, 64px) / 1.1 "JetBrains Mono", monospace;
+    color: #e8ecf4;
+  }
+  .ph-band__line :global(.scramble-char) {
+    color: #38bdf8;
+  }
+  @media (max-width: 900px) {
+    .ph-steps,
+    .ph-steps--3 {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
+
+<script>
+  import { ScrollTrigger, gsap, initMotion, prefersReducedMotion, scramblePhrases } from "@lib/motion";
+
+  if (!prefersReducedMotion()) {
+    gsap.from("[data-intro]", { y: 24, opacity: 0, duration: 0.7, stagger: 0.08, ease: "power3.out" });
+    for (const word of document.querySelectorAll<HTMLElement>("[data-split]")) {
+      const text = word.textContent ?? "";
+      word.setAttribute("aria-label", text);
+      word.innerHTML = [...text].map((ch) => `<span class="ch" aria-hidden="true">${ch}</span>`).join("");
+      gsap.from(word.querySelectorAll(".ch"), {
+        yPercent: 110,
+        duration: 0.7,
+        stagger: 0.025,
+        ease: "power3.out",
+        scrollTrigger: { trigger: word, start: "top 85%", once: true },
+      });
+    }
+  }
+
+  initMotion();
+
+  const line = document.querySelector<HTMLElement>("[data-scramble]");
+  if (line) {
+    const phrases = JSON.parse(line.dataset.scramble ?? "[]") as string[];
+    ScrollTrigger.create({ trigger: line, start: "top 85%", once: true, onEnter: () => scramblePhrases(line, phrases) });
+  }
+</script>

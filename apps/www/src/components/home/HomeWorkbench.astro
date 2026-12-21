@@ -1,0 +1,45 @@
+---
+import { type Locale, useTranslations } from "@i18n/index";
+import { SITE_URLS } from "@lib/urls";
+
+interface Props {
+  locale: Locale;
+  slug: string;
+  labRoute: string;
+  stack: string;
+}
+
+const { locale, slug, labRoute, stack } = Astro.props;
+const t = useTranslations(locale);
+const labUrl = `${SITE_URLS.lab}${labRoute}/`;
+---
+
+<div class="wb-panel home-workbench" data-tilt="4" data-intro-card>
+  <div class="wb-bar">
+    <span class="font-mono text-xs text-wb-text truncate">{slug}<span class="text-wb-muted"> · {stack}</span></span>
+    <div class="flex gap-2 shrink-0">
+      <a class="wb-btn wb-btn--ghost wb-btn--sm" href={labUrl} target="_blank" rel="noopener">{t("home.workbench.openLab")}</a>
+      <a class="wb-btn wb-btn--primary wb-btn--sm" href={`/r/${slug}`}>{t("showcase.viewCode")}</a>
+    </div>
+  </div>
+  <div class="home-workbench__stage">
+    <iframe data-src={labUrl} title={`${slug} live preview`} loading="lazy"></iframe>
+  </div>
+</div>
+
+<style>
+  .home-workbench {
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+  .home-workbench__stage {
+    height: 520px;
+    background: #0b1120;
+  }
+  .home-workbench__stage iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+</style>
