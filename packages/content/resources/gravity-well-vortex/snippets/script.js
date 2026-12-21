@@ -138,9 +138,12 @@ function frame() {
   drawSphere(p);
   placeChips(p);
   captions.style.opacity = String(Math.max(0, (p - 0.82) / 0.18));
-  requestAnimationFrame(frame);
+  if (!reduceMotion) requestAnimationFrame(frame);
 }
 
-window.addEventListener("resize", resize);
+window.addEventListener("resize", () => {
+  resize();
+  if (reduceMotion) frame();
+});
 resize();
 requestAnimationFrame(frame);

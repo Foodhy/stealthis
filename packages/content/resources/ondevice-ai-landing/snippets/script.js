@@ -15,13 +15,26 @@ for (const link of document.querySelectorAll(".roll")) {
   }
 }
 
+const fittedCanvases = new WeakMap();
+
 function fitCanvas(canvas) {
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
   const width = canvas.clientWidth || canvas.parentElement.clientWidth;
   const height = canvas.clientHeight || canvas.parentElement.clientHeight;
-  canvas.width = Math.floor(width * dpr);
-  canvas.height = Math.floor(height * dpr);
+  const pixelWidth = Math.floor(width * dpr);
+  const pixelHeight = Math.floor(height * dpr);
   const ctx = canvas.getContext("2d");
+  const previous = fittedCanvases.get(canvas);
+  if (
+    !previous ||
+    previous.pixelWidth !== pixelWidth ||
+    previous.pixelHeight !== pixelHeight ||
+    previous.dpr !== dpr
+  ) {
+    canvas.width = pixelWidth;
+    canvas.height = pixelHeight;
+    fittedCanvases.set(canvas, { pixelWidth, pixelHeight, dpr });
+  }
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   return { ctx, width, height };
 }
