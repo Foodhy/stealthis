@@ -1,0 +1,80 @@
+---
+slug: remote-browser-runtimes
+title: Remote Browser Runtimes for Playwright
+description: Choose a managed browser by how Playwright connects, what state survives, and how a person can step in.
+category: recommendations
+type: recommendation
+recommendationKind: platforms
+tags: [browser automation, remote browser, playwright, chromium, cdp, browser profiles]
+comparison: [Playwright connection, State between runs, Human view]
+options:
+  - name: Browserbase
+    url: https://www.browserbase.com/blog/what-is-a-browserbase-browser
+    docs: https://docs.browserbase.com/platform/browser/core-features/contexts
+    description: Create a browser through the Sessions API and attach Playwright to its CDP URL.
+    bestFor: API-driven browser runs with reusable sign-in state
+    pros: [Reusable browser contexts, Session recordings and a live viewer]
+    cons: [Saving session changes requires a context configured to persist]
+    attributes:
+      Playwright connection: "CDP URL from Sessions API"
+      State between runs: "Opt-in saved context"
+      Human view: "Session Live View"
+  - name: Browserless
+    url: https://docs.browserless.io/overview/getting-started/connect-playwright
+    docs: https://docs.browserless.io/baas/session-management/persisting-state
+    description: Connect supported Playwright clients to an on-demand Chromium endpoint or create a persisted session through REST.
+    bestFor: On-demand runs that may reuse a saved browser profile
+    pros: [Native Playwright and CDP endpoints, Explicit session lifetime]
+    cons: [Browserless documents its session API's process keep-alive option for Puppeteer]
+    attributes:
+      Playwright connection: "Native Playwright or CDP endpoint"
+      State between runs: "Persisted session or saved profile"
+      Human view: "Optional live URL"
+  - name: Cloudbrowser
+    url: https://cloudbrowser.tv/virtual-browser#virtual-browser-automation
+    docs: https://cloudbrowser.tv/docs/connections
+    description: Attach Playwright to a named browser that a teammate can also open as a remote Chrome desktop.
+    bestFor: Repeat work in a saved desktop profile prepared by hand
+    pros: [Read-only or interactive Live View, Pause and resume the same profile]
+    cons: [Pausing ends the live connection and can lose unsaved page state]
+    attributes:
+      Playwright connection: "CDP link for a running browser"
+      State between runs: "Saved profile after pause and resume"
+      Human view: "Remote desktop with separate permissions"
+  - name: Cloudflare Browser Run
+    url: https://developers.cloudflare.com/browser-run/
+    docs: https://developers.cloudflare.com/browser-run/features/reuse-sessions/
+    description: Run Chromium through a Workers binding, with a Playwright client and live inspection for active sessions.
+    bestFor: Browser automation that already runs in Cloudflare Workers
+    pros: [Workers binding, Live View and session recordings]
+    cons: [An idle session can expire before a later job reaches it]
+    attributes:
+      Playwright connection: "Cloudflare Playwright via Workers binding"
+      State between runs: "Reuse an active session until it expires"
+      Human view: "Live View for active sessions"
+license: MIT
+difficulty: easy
+tech: []
+targets: []
+createdAt: 2026-12-13
+updatedAt: 2026-12-13
+---
+
+Choose the runtime based on what the next job needs. Debugging a running tab,
+starting a new session with a saved sign-in, and resuming a named desktop each
+need a different lifecycle. Playwright's
+[`connectOverCDP()`](https://playwright.dev/docs/api/class-browsertype#browser-type-connect-over-cdp)
+attaches to a Chromium browser. Match the connection call to the endpoint in
+the provider's setup guide.
+
+Check with a test account and a harmless draft field. Reconnect to the same
+running session and see whether the field is still there. Then end or pause the
+session as your workflow requires, start the next run, and independently check
+the sign-in and the draft. A saved cookie can identify the test account in a new
+process while the unsent draft disappears. Test the human viewer separately with
+the intended observer permissions.
+
+See the [Browserbase viewer](https://docs.browserbase.com/platform/browser/observability/session-live-view),
+[Browserless live URL](https://docs.browserless.io/bql-schema/operations/mutations/live-url),
+and [Browser Run Live View](https://developers.cloudflare.com/browser-run/features/live-view/)
+for their setup steps. This comparison was contributed by a Cloudbrowser team member.
